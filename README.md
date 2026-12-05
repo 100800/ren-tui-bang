@@ -107,6 +107,3 @@ APP 内有在线客服入口，任课堂板块也有帮助。遇到结算问题�
 
 1. 点链接注册👉 https://tg.bd.cn/#/pages/login/register?invite_code=2214223&qd=self_team_android ，邀请码：2214223
 2. 注册完先去任课堂补课，再接单
-3. 用我邀请码注册的，截图私信我，免费领一份资料
-
-![任推邦海报](rentuibang_poster.jpg)
